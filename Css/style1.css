@@ -1,0 +1,26 @@
+.red{
+    width: 200px; height: 200px;
+    background-color: red;
+    color: aqua;
+}
+.text-blue{
+    width: 200px; height: 200px;
+    background-color: blue;
+    color: aliceblue;
+}
+#black{
+    width: 200px; height: 200px;
+    background-color: black;
+    color: blue;
+}
+.box1{
+    width: 100px; height: 100px;
+    background-color: aliceblue;
+    margin: auto ;
+}
+/* 
+margin-top
+margin-buttom
+margin-right
+margin-left
+ */

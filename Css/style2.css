@@ -1,0 +1,59 @@
+body{
+    background-color: rgb(12, 19, 19);
+    background-size: 100% 100%;
+    background-attachment: fixed;
+}
+.box{
+    width: 200px;
+    height: 100px;
+    background-image: linear-gradient(to bottom , rgb(215, 142, 6),black) ;
+}
+.box-2{
+    margin-top: 10px;
+    width: 300px;
+    height: 100px;
+    background-image: radial-gradient(circle,red ,blue ,pink );
+
+}
+.box-3{
+    margin-top: 10px;
+    width: 300px;
+    height: 100px;
+    background-image: conic-gradient(red ,blue ,pink );
+     box-shadow: 2px 2px 4px ghostwhite;
+}
+.shadow{
+    margin-top: 10px;
+    width: 300px;
+    height: 100px;
+    background-color: blue;
+    box-shadow: 2px 2px 4px rgb(4, 17, 1);
+} 
+p{
+    background-color  :  aliceblue;
+    width: 2000px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-family: "Edu NSW ACT Cursive", cursive;
+}
+/* Flex Box */
+.box-4{
+    display: flex;/* auto keep size = in box  */
+    /* flex-wrap: nowrap; Keep To Down If long //nowrap bongroum item  */
+    width: 500px;
+    height: 200px;
+    background-color: aqua;
+    flex-direction: column;
+    gap: 10px ;/*For Space all Child in super class When Have  Flex */
+    justify-content: space-around;/* Make For place = of Box  */
+    align-items: start;/* start center end  */
+}
+.bxo{
+    width:100px;
+    height: 20px;
+    background-color: aliceblue;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    
+}

@@ -1,0 +1,120 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+}
+ul{
+    list-style-type: none;
+}
+.body{
+    font-size: 25px;
+    background-color: #eee;
+}
+.navi{
+    width: 100%;
+     background-color:#eee ;
+}
+.menu{
+    width: 90%;
+    height: 50px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5px;
+}
+.menu-left{
+    width: 30%;
+   height: 100%;
+}
+.menu-center{
+    width: 35%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.menu-right{
+    width: 45%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
+/* Menu Mid */
+.menu-left>ul{
+    display: flex;
+    gap: 20px;
+     font-weight: bold ;/* 500*/
+    text-transform: uppercase;
+    height: 100%;
+    align-items: center;
+}
+.menu>.menu-left>ul>li{
+    height: 100%;
+    display: flex;
+    align-items: center;
+    padding: 0 10px;
+}
+.menu-left>ul>li:hover{
+    background-color: #bab8b8;
+    cursor: pointer;
+}
+.menu-center>img{
+    width: 140px;
+}
+/* menu right */
+.menu-right>ul{
+    display: flex;
+    align-items: center;
+    height: 100%;
+    gap: 15px;
+}
+.menu-right>ul>li{
+   /* background-color: #eee; */
+}
+.menu-right>ul>li :first-child{
+    height: 70%;
+    padding: 8px 0;
+}
+.txt-search>input:focus{
+    outline: none;
+}
+.txt-search{
+    height: 100%;
+    border: 1px solid rgb(143, 143, 145);
+    display: flex;
+    border-radius: 5px;
+    overflow: hidden;
+}
+.txt-search>input{
+    height: 100%;
+    border: none;
+    background-color: #eee;
+}
+.txt-search>span{
+    display: block;
+    align-items: center;
+    padding: 0 5px;
+    margin-top: -15px;
+}
+.menu-right>ul>li{
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 20px;
+    text-transform: uppercase;
+
+}
+.menu-right>ul>li:nth-child(2),
+:nth-child(3),:nth-child(4){
+    margin-top: -10px;
+}
+.menu-right>ul>li:hover:not(:first-child){ /* nth-child(Number) */
+    background-color: #898686;
+    cursor: pointer;
+}
